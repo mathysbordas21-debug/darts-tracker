@@ -1,3 +1,4 @@
+// V3 uses a self-contained index.html. Retained for compatibility with cached V2 pages.
 'use strict';
 const $=id=>document.getElementById(id), KEY='darts-tracker-v2', defaultPlaces=['Appart','Oradour','Tournoi','Bowling','Comité','Ligue','LFC'], defaultCats=['Match','Échauffement','Entraînement'], types=['180','171','Finish','501','Cricket','Shanghai points','Shanghai fléchettes','Bermuda','High Score'];
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
